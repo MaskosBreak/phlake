@@ -1,0 +1,92 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;   
+
+}
+.chokokutai-regular {
+  font-family: "Chokokutai", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+body{
+    background-color: black;
+    color:#a21717;
+}
+nav{
+    width: 100%;
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 60px;
+    position: fixed;
+    background-color: #a21717;
+}
+
+
+.title1 h3{
+    font-size: 2rem;
+    color: black;
+    font-family: Chokokutai;
+    transition: 0.2s ease-in-out;
+
+}
+a{
+    text-decoration: none;
+    color: black;
+    transition: 0.2s ease-in-out;
+}
+.as{
+    display: flex;
+    gap: 30px;
+    /* color: #a65fc5; */
+
+}
+.title2{
+    height: 100vh;
+    background-image: url(https://images3.alphacoders.com/264/264405.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+.title2 h1{
+    text-align: center;
+    color: #a21717;
+    padding: 100px;
+    font-size: 80px;
+    padding-right: 60%;
+}
+
+.text{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+.text h2{
+    text-align:center;
+    font-size: 30px;
+}
+.text p{
+    text-align: center;
+    padding-left: 70px;
+    padding-right: 70px;
+}
+
+nav a:hover{
+    cursor: pointer;
+    color: #ffffff; 
+}
+.title1 h3:hover{
+    cursor:pointer;
+    color: white;
+    font-weight: bold;
+}
+
